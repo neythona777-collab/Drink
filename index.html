@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh & Chill - ហាងភេសជ្ជៈស្រស់ថ្លា</title>
+    <style>
+        /* CSS Reset & Basic Setup */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Khmer OS Siemreap';
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header / Navigation */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff6b6b;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ee5253;
+        }
+
+        /* Menu Section */
+        .menu-container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+        }
+
+        .drink-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .drink-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .drink-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .drink-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .drink-info {
+            padding: 1.5rem;
+        }
+
+        .drink-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .drink-desc {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .drink-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #2ea44f;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+        }
+
+        /* Responsive Fixes */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* អាចបន្ថែម JavaScript សម្រាប់ Toggle Menu ពេលក្រោយ */
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo">🧋 Fresh & Chill</a>
+            <ul class="nav-links">
+                <li><a href="#home">ទំព័រដើម</a></li>
+                <li><a href="#menu">ម៉ឺនុយ</a></li>
+                <li><a href="#about">អំពីយើង</a></li>
+                <li><a href="#contact">ទំនាក់ទំនង</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero" id="home">
+        <h1>ទទួលយកភាពស្រស់ថ្លារៀងរាល់ថ្ងៃ!</h1>
+        <p>យើងមានលក់ភេសជ្ជៈគ្រប់ប្រភេទ ធ្វើថ្មីៗជារៀងរាល់ថ្ងៃ ជាមួយនឹងគ្រឿងផ្សំធម្មជាតិមានគុណភាពខ្ពស់។</p>
+        <a href="#menu" class="btn">មើលម៉ឺនុយភេសជ្ជៈ</a>
+    </section>
+
+    <!-- Drink Menu Section -->
+    <section class="menu-container" id="menu">
+        <h2 class="section-title">ម៉ឺនុយពេញនិយម</h2>
+        
+        <div class="drink-grid">
+            
+            <!-- Card 1 -->
+            <div class="drink-card">
+                <img src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=600&q=80" alt="Iced Coffee" class="drink-img">
+                <div class="drink-info">
+                    <h3 class="drink-title">កាហ្វេទឹកដោះគោទឹកកក</h3>
+                    <p class="drink-desc">កាហ្វេឈ្ងុយឆ្ងាញ់ប្រកបដោយរសជាតិដិត គួបផ្សំជាមួយទឹកដោះគោខាប់ផ្អែមល្មម។</p>
+                    <div class="drink-bottom">
+                        <span class="price">$2.50</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">កុម្ម៉ង់</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="drink-card">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Fruit Cocktail" class="drink-img">
+                <div class="drink-info">
+                    <h3 class="drink-title">ស្រាក្រឡុកផ្លែឈើស្រស់</h3>
+                    <p class="drink-desc">ការរួមបញ្ចូលគ្នានៃផ្លែឈើស្រស់ៗជាច្រើនមុខ ផ្តល់អារម្មណ៍ស្រស់ថ្លា និងវីតាមីន។</p>
+                    <div class="drink-bottom">
+                        <span class="price">$3.00</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">កុម្ម៉ង់</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="drink-card">
+                <img src="https://images.unsplash.com/photo-1525385133512-2f3bdd039054?auto=format&fit=crop&w=600&q=80" alt="Mango Smoothie" class="drink-img">
+                <div class="drink-info">
+                    <h3 class="drink-title">ស្វាយក្រឡុក (Mango Smoothie)</h3>
+                    <p class="drink-desc">ស្វាយទុំធម្មជាតិក្រឡុកយ៉ាងម៉ត់ រលោង ផ្អែមឆ្ងាញ់ជាប់មាត់។</p>
+                    <div class="drink-bottom">
+                        <span class="price">$2.75</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">កុម្ម៉ង់</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="drink-card">
+                <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=600&q=80" alt="Matcha Green Tea" class="drink-img">
+                <div class="drink-info">
+                    <h3 class="drink-title">តែបៃតងម៉ាត់ឆា (Matcha Green Tea)</h3>
+                    <p class="drink-desc">តែបៃតងនាំចូលពីជប៉ុន មានក្លិនឈ្ងុយ និងមានអត្ថប្រយោជន៍ច្រើនចំពោះសុខភាព។</p>
+                    <div class="drink-bottom">
+                        <span class="price">$2.80</span>
+                        <a href="#" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">កុម្ម៉ង់</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Fresh & Chill Drink Shop. រក្សាសិទ្ធិគ្រប់យ៉ាង។</p>
+        <p>អាសយដ្ឋាន៖ ភ្នំពេញ, កម្ពុជា | ទូរស័ព្ទ៖ 012 345 678</p>
+    </footer>
+
+</body>
+</html>
